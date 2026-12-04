@@ -143,6 +143,22 @@
   ],
   "certificates": [
     {
+      "title": "Belajar Dasar Manajemen Proyek",
+      "issuer": "Dicoding",
+      "date": "4 Desember 2026",
+      "date_en": "December 4, 2026",
+      "validUntil": "4 Desember 2029",
+      "validUntil_en": "December 4, 2029",
+      "credential": "QLZ9N6VG9Z5D",
+      "verifyUrl": "https://dicoding.com/certificates/QLZ9N6VG9Z5D",
+      "file": "certificates/belajar-dasar-manajemen-proyek.pdf",
+      "hours": "11 jam",
+      "hours_en": "11 hours",
+      "icon": "📋",
+      "description": "Membahas tuntas dasar manajemen proyek sebagai pondasi menjadi manajer proyek — pengenalan manajemen proyek, siklus dan metodologi (Waterfall vs Agile, Lean, Six Sigma), struktur dan budaya organisasi, hingga karier manajer proyek.",
+      "description_en": "Covering the fundamentals of project management — project lifecycle and methodologies (Waterfall vs Agile, Lean, Six Sigma), organisational structure and culture, and the project manager career path."
+    },
+    {
       "title": "Memulai Pemrograman Dengan Java",
       "issuer": "Dicoding",
       "date": "28 November 2026",
