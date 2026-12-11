@@ -538,3 +538,20 @@ html[data-theme="light"] .shadow-item:hover{border-color:rgba(124,58,237,.45);ba
 }
 
 
+
+/* MOBILE LITE MODE — approved by Leon 2026-11-22 ("Perbaiki sekarang").
+   Phones / coarse pointers: static glitch frame (JS draws one frame, see
+   script.js isLite), no backdrop blur over the moving canvas, and the
+   continuous CSS loops paused. Desktop + fine pointers are untouched.
+   Revert: delete this block and the liteMode checks in script.js/index.html. */
+@media (max-width:650px),(hover:none) and (pointer:coarse){
+  .glitch-bg{opacity:.35}
+  .navbar{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(7,7,17,.97)}
+  html[data-theme="light"] .navbar{background:rgba(244,242,251,.98)}
+  .wheel-center{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(25,21,42,.94)}
+  html[data-theme="light"] .wheel-center{background:rgba(255,255,255,.96)}
+  .contact-panel .social-link{backdrop-filter:none;-webkit-backdrop-filter:none}
+  .marquee-track,.hero-ghost,.hero-scroll,.portrait-frame,.portrait-glow,.portrait-orbit,.portrait-scan,.wheel-sweep,.wheel-arc,.wheel-ticks,.wave-shift,.hud-live-dot,.wheel-item.is-active,.works-wheel.is-auto .wheel-center::before{animation:none!important}
+  .portrait-frame,.portrait-glow{translate:none!important;scale:1!important}
+  .works-detail .wheel-detail-card{animation:detail-in .5s ease both}
+}

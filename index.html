@@ -33,7 +33,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=lite-v1">
+  <link rel="stylesheet" href="style.css?v=lite-v2">
 </head>
 <body>
   <canvas id="glitchBg" class="glitch-bg" aria-hidden="true"></canvas>
@@ -425,7 +425,7 @@
       }
       let html = '';
       if (above.length) html += '<div class="shadow-list shadow-above">' + above.map((idx, pos) => shadowRow(idx, above.length - pos)).join("") + '</div>';
-      html += '<article class="project-card wheel-detail-card" data-index="'+String(wheelIndex+1).padStart(2,"0")+'"><div class="project-top"><span class="project-icon">'+esc(project.icon)+'</span><span class="project-index">PROJECT / '+String(wheelIndex+1).padStart(2,"0")+'</span></div><p class="project-category">'+esc(project.category)+'</p><h3>'+esc(project.title)+'</h3><p class="project-description">'+esc(pickText(project, "description"))+'</p><div class="tags">'+(project.tags||[]).map(tag=>'<span>'+esc(tag)+'</span>').join("")+'</div><a class="project-link" href="'+esc(project.url || GITHUB_REPOS)+'" target="_blank" rel="noopener noreferrer">'+esc(t("projects.explore"))+' <span>↗</span></a></article>';
+      html += '<article class="project-card wheel-detail-card" data-index="'+String(wheelIndex+1).padStart(2,"0")+'"><div class="project-top"><span class="project-icon">'+esc(project.icon)+'</span><span class="project-index">PROJECT / '+String(wheelIndex+1).padStart(2,"0")+'</span></div><p class="project-category">'+esc(project.category)+'</p><h3>'+esc(project.title)+'</h3><p class="project-description">'+esc(pickText(project, "description"))+'</p><div class="tags">'+(project.tags||[]).map(tag=>'<span>'+esc(tag)+'</span>').join("")+'</div><a class="project-link" href="'+esc(project.url || GITHUB_REPOS)+'" target="_blank" rel="noopener noreferrer">'+esc(t("projects.explore"))+' <span>↗</span></a>'+(project.githubUrl?'<a class="project-link" style="margin-left:18px" href="'+esc(project.githubUrl)+'" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a>':'')+'</article>';
       if (below.length) html += '<div class="shadow-list shadow-below">' + below.map((idx, pos) => shadowRow(idx, pos + 1)).join("") + '</div>';
       worksDetail.innerHTML = html;
       if (wheelCount) {
@@ -649,6 +649,6 @@
     applyLanguage(currentLang);
     loadPortfolioData();
   </script>
-  <script src="script.js?v=lite-v1"></script>
+  <script src="script.js?v=lite-v2"></script>
 </body>
 </html>

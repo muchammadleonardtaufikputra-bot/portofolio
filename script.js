@@ -166,6 +166,7 @@ document.getElementById("year").textContent =
  const links=Array.from(document.querySelectorAll('.nav-links a[href^="#"]'));
  if(!sections.length)return;
  const reduceMotion=window.matchMedia("(prefers-reduced-motion: reduce)");
+ const liteMode=window.matchMedia("(max-width: 650px), (hover: none) and (pointer: coarse)");
  sections.forEach(section=>section.classList.add("nav-reveal"));
  const home=document.querySelector("main > section#home");
  if(home)requestAnimationFrame(()=>home.classList.add("section-entered"));
@@ -196,7 +197,7 @@ document.getElementById("year").textContent =
  sections.forEach(section=>activeObserver.observe(section));
  let transitionTimer;
  function playTransition(target){
-   if(reduceMotion.matches)return;
+   if(reduceMotion.matches||liteMode.matches)return;
    document.body.classList.remove("page-glitch");
    target.classList.remove("section-jump");
    // Restart the CSS animations for repeated visits to the same section.
@@ -234,6 +235,11 @@ document.getElementById("year").textContent =
   const ctx=canvas.getContext("2d");
   if(!ctx) return;
   const reduceMotion=window.matchMedia("(prefers-reduced-motion: reduce)");
+  // MOBILE LITE MODE (Leon: "Perbaiki sekarang", 2026-11-22): phones / coarse
+  // pointers get the static glitch frame instead of the 30fps canvas, so the
+  // page stops fighting the phone GPU. Desktop behaviour is unchanged.
+  const liteMode=window.matchMedia("(max-width: 650px), (hover: none) and (pointer: coarse)");
+  const isLite=function(){return reduceMotion.matches||liteMode.matches;};
   const GLYPHS="01<>[]{}#$%&*+=;:/\\|ﾊﾋﾌﾍﾎﾏﾐﾑﾒﾓｱｲｳｴｵ";
   let w=0,h=0,cols=[],drops=[],parts=[],raf=0,last=0;
   let nextBurst=performance.now()+2200,burstUntil=0,scanY=-140;
@@ -315,11 +321,12 @@ document.getElementById("year").textContent =
     }
     drawParts(light);
   }
-  function start(){if(reduceMotion.matches){drawStatic();return;}cancelAnimationFrame(raf);last=0;raf=requestAnimationFrame(frame);}
+  function start(){if(isLite()){drawStatic();return;}cancelAnimationFrame(raf);last=0;raf=requestAnimationFrame(frame);}
   function stop(){cancelAnimationFrame(raf);raf=0;}
   let resizeTimer;
-  window.addEventListener("resize",function(){clearTimeout(resizeTimer);resizeTimer=setTimeout(function(){resize();if(reduceMotion.matches)drawStatic();},180);});
+  window.addEventListener("resize",function(){clearTimeout(resizeTimer);resizeTimer=setTimeout(function(){resize();if(isLite())drawStatic();},180);});
   document.addEventListener("visibilitychange",function(){if(document.hidden)stop();else start();});
-  if(reduceMotion.addEventListener)reduceMotion.addEventListener("change",function(){if(reduceMotion.matches){stop();drawStatic();}else start();});
+  if(reduceMotion.addEventListener)reduceMotion.addEventListener("change",function(){if(isLite()){stop();drawStatic();}else start();});
+  if(liteMode.addEventListener)liteMode.addEventListener("change",function(){if(isLite()){stop();drawStatic();}else start();});
   resize();start();
 })();

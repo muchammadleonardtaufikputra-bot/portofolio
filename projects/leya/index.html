@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="LEYA — Leon's Electronic Youth Assistant: asisten AI suara pribadi dengan HUD singa emas Singa Gelap, mode bubble melayang, tools laptop, dan memori jangka panjang.">
+<meta name="theme-color" content="#100d07">
+<meta property="og:title" content="LEYA | Leon's Electronic Youth Assistant">
+<meta property="og:description" content="Asisten AI suara pribadi dengan HUD singa emas yang beranimasi mengikuti suara.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://muchammadleonardtaufikputra-bot.github.io/portofolio/projects/leya/">
+<meta property="og:image" content="https://muchammadleonardtaufikputra-bot.github.io/portofolio/projects/leya/leya-hud.jpg">
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+<title>LEYA | Leon's Electronic Youth Assistant</title>
+<style>
+:root{color-scheme:dark;--bg:#100d07;--panel:#1b160d;--panel2:#241b0f;--line:#4a3a20;--text:#fff7e6;--muted:#cbbb9b;--gold:#ffc233;--gold2:#ffdf8a;--green:#61d6a5;--pink:#ff7aa8;--cyan:#53d9ee}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 78% -12%,#5a3d0d 0,transparent 42%),radial-gradient(ellipse at 8% 18%,#2c2110 0,transparent 34%),var(--bg);color:var(--text);font:14px/1.55 Inter,system-ui,Arial,sans-serif}
+code,pre{font-family:ui-monospace,Menlo,Consolas,monospace}
+.shell{max-width:1100px;margin:auto;padding:22px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:15px;border-bottom:1px solid var(--line);padding-bottom:17px}
+.brand{font-weight:900;letter-spacing:.16em;color:var(--gold)}
+.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.2em;margin-top:3px}
+.top a{color:var(--gold2);text-decoration:none}
+.top a:hover,.btn:hover{filter:brightness(1.08)}
+.hero{padding:30px 0 18px;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(300px,.95fr);gap:26px;align-items:center}
+.eyebrow{color:var(--green);letter-spacing:.17em;font-size:10px;font-weight:800}
+.hero h1{font-size:clamp(38px,6vw,68px);line-height:.98;margin:8px 0 12px;letter-spacing:-.04em}
+.hero h1 span{display:block;font-size:clamp(24px,3.4vw,40px);line-height:1.08;color:var(--gold);letter-spacing:-.025em}
+.lead{color:var(--muted);font-size:16px;max-width:620px}
+.muted{color:var(--muted)}.gold{color:var(--gold)}.green{color:var(--green)}.pink{color:var(--pink)}
+.toolbar{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}
+.btn{display:inline-block;background:var(--gold);color:#211603;font-weight:850;padding:10px 14px;border-radius:8px;text-decoration:none}
+.btn.ghost{background:#2a2113;border:1px solid #665026;color:var(--text)}
+.pill{display:inline-flex;align-items:center;gap:7px;border:1px solid #665026;color:var(--gold2);border-radius:30px;padding:7px 12px;font-size:11px;font-weight:800;letter-spacing:.06em}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}
+.visual{margin:0;background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:12px;box-shadow:0 24px 70px rgba(0,0,0,.35)}
+.visual-frame{position:relative;overflow:hidden;border-radius:13px;border:1px solid #665026;background:#171106}
+.visual img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;transition:filter .25s ease,transform .25s ease}
+.visual[data-state="listening"] img{filter:saturate(1.12) brightness(1.05)}
+.visual[data-state="speaking"] img{filter:saturate(1.2) brightness(1.12);transform:scale(1.018)}
+.visual[data-state="muted"] img{filter:grayscale(.35) brightness(.72)}
+.state-chip{position:absolute;left:14px;top:14px;background:rgba(16,13,7,.82);border:1px solid rgba(255,194,51,.55);color:var(--gold2);border-radius:999px;padding:6px 10px;font-size:11px;font-weight:900;letter-spacing:.12em;backdrop-filter:blur(6px)}
+.visual figcaption{color:var(--muted);font-size:12px;padding:11px 3px 2px}
+.state-controls{display:flex;flex-wrap:wrap;gap:7px;margin-top:11px}
+.state-controls button{appearance:none;border:1px solid #665026;background:#21190d;color:var(--muted);border-radius:999px;padding:7px 11px;font:inherit;font-size:12px;font-weight:800;cursor:pointer}
+.state-controls button[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#211603}
+.state-log{margin-top:10px;background:#120e07;border:1px solid #3c2f19;border-radius:9px;padding:10px 12px;color:var(--gold2);font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;min-height:42px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin-top:8px}
+.card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:13px;padding:16px;min-width:0}
+.metric-label{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.metric{font-size:29px;font-weight:850;margin-top:7px;color:var(--gold2)}
+.metric-sub{font-size:11px;color:var(--muted)}
+.layout{display:grid;grid-template-columns:1.2fr 1fr;gap:14px;margin-top:14px}
+.card h2{font-size:16px;margin:0 0 12px}
+.card p{color:var(--muted)}
+ul.tight{margin:0;padding-left:18px;color:var(--muted)}
+ul.tight li{margin-bottom:8px}
+ul.tight b{color:var(--text)}
+.steps{display:grid;gap:10px}
+.step{display:flex;gap:12px;align-items:flex-start;background:rgba(255,194,51,.045);border:1px solid #3c2f19;border-radius:10px;padding:12px}
+.step-num{flex:0 0 auto;width:30px;height:30px;display:grid;place-items:center;border-radius:50%;background:var(--gold);color:#211603;font-weight:900}
+.step b{display:block;margin-bottom:2px}
+.step span{color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:7px}
+.tag{border:1px solid #665026;background:#2a2113;color:var(--gold2);border-radius:999px;padding:5px 9px;font-size:11px;font-weight:800}
+.notice{border:1px solid #665026;background:#2c2110;color:#ffe2a0;padding:14px;border-radius:11px;margin-top:14px}
+.notice a{color:var(--gold2)}
+.foot{padding:24px 0 10px;text-align:center;color:var(--muted);font-size:11px}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.layout{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:540px){.shell{padding:14px}.top{align-items:flex-start;flex-direction:column}.grid{grid-template-columns:1fr}.hero{padding-top:22px}.lead{font-size:15px}}
+@media(prefers-reduced-motion:reduce){.visual img{transition:none}}
+</style>
+</head>
+<body>
+<main class="shell">
+<header class="top">
+  <div class="brand">LEYA<small>LEON'S ELECTRONIC YOUTH ASSISTANT</small></div>
+  <a href="../../">← Kembali ke Portfolio</a>
+</header>
+
+<section class="hero">
+  <div>
+    <div class="eyebrow">VOICE AI • PYTHON • PYQT6 • HUD</div>
+    <h1>LEYA <span>Leon&rsquo;s Electronic Youth Assistant</span></h1>
+    <p class="lead">Asisten AI suara pribadi di laptop: bisa diajak ngobrol real-time, tampil sebagai HUD singa emas <b class="gold">“Singa Gelap”</b> yang beranimasi mengikuti suara, lalu mengecil jadi bubble melayang saat HUD diminimalkan.</p>
+    <div class="pill"><i aria-hidden="true"></i> SINGA GELAP HUD</div>
+    <div class="toolbar">
+      <a class="btn" href="https://github.com/muchammadleonardtaufikputra-bot/LEYA" target="_blank" rel="noopener noreferrer">Lihat repo LEYA ↗</a>
+      <a class="btn ghost" href="../../#projects">Proyek lain</a>
+    </div>
+  </div>
+
+  <figure class="visual" id="leyaVisual" data-state="idle">
+    <div class="visual-frame">
+      <img src="leya-hud.jpg" width="900" height="900" alt="HUD LEYA dengan singa emas chibi di tengah cincin emas" fetchpriority="high" decoding="async">
+      <span class="state-chip" id="stateChip">IDLE</span>
+    </div>
+    <figcaption>Render HUD Singa Gelap. Coba tombol status di bawah — ini simulasi tampilan untuk menunjukkan perubahan state LEYA.</figcaption>
+    <div class="state-controls" role="group" aria-label="Simulasi status LEYA">
+      <button type="button" data-state="idle" aria-pressed="true">Idle</button>
+      <button type="button" data-state="listening" aria-pressed="false">Listening</button>
+      <button type="button" data-state="speaking" aria-pressed="false">Speaking</button>
+      <button type="button" data-state="muted" aria-pressed="false">Muted</button>
+    </div>
+    <div class="state-log" id="stateLog" aria-live="polite">LEYA siap. HUD singa bernapas pelan sambil menunggu perintah.</div>
+  </figure>
+</section>
+
+<section class="grid" aria-label="Ringkasan LEYA">
+  <div class="card"><div class="metric-label">Percakapan</div><div class="metric">Live</div><div class="metric-sub">Ngobrol suara real-time dengan Gemini Live</div></div>
+  <div class="card"><div class="metric-label">Mode tampilan</div><div class="metric">2</div><div class="metric-sub">HUD penuh dan bubble singa melayang</div></div>
+  <div class="card"><div class="metric-label">Konteks</div><div class="metric">Memory</div><div class="metric-sub">Memori jangka panjang untuk hal yang perlu diingat</div></div>
+</section>
+
+<div class="layout">
+  <section class="card">
+    <h2>Cara LEYA bekerja</h2>
+    <div class="steps">
+      <div class="step"><span class="step-num">1</span><div><b>Dengar</b><span>LEYA menerima perintah suara dan menampilkan state listening di HUD.</span></div></div>
+      <div class="step"><span class="step-num">2</span><div><b>Pahami</b><span>Percakapan diproses secara real-time, termasuk konteks dari memori jangka panjang.</span></div></div>
+      <div class="step"><span class="step-num">3</span><div><b>Bertindak</b><span>Tools membantu membuka aplikasi, bekerja dengan file, mencari informasi web, dan tugas laptop lain yang didukung.</span></div></div>
+      <div class="step"><span class="step-num">4</span><div><b>Jawab</b><span>LEYA menjawab dengan suara sementara glow dan animasi singa mengikuti aktivitasnya.</span></div></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Fitur utama</h2>
+    <ul class="tight">
+      <li><b>Suara real-time</b> — percakapan terasa seperti ngobrol, bukan menunggu satu perintah selesai dulu.</li>
+      <li><b>HUD Singa Gelap</b> — singa emas chibi dengan cincin HUD, glow state, animasi napas, dan redup saat muted.</li>
+      <li><b>Bubble melayang</b> — minimize HUD menjadi logo singa kecil; klik bubble untuk membuka HUD lagi.</li>
+      <li><b>Tools laptop</b> — membantu membuka aplikasi, mengelola file, dan mencari informasi melalui web.</li>
+      <li><b>Memori jangka panjang</b> — menyimpan konteks penting supaya percakapan berikutnya lebih nyambung.</li>
+      <li><b>Bahasa Indonesia</b> — diarahkan untuk menjawab santai dan natural dalam Bahasa Indonesia.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>Yang saya kembangkan</h2>
+    <p>LEYA adalah hasil pengembangan dan personalisasi saya: identitas baru sebagai <b class="gold">Leon&rsquo;s Electronic Youth Assistant</b>, tema HUD Singa Gelap, aset singa resolusi tinggi, bubble berlogo singa, serta penyesuaian pengalaman dan bahasa untuk kebutuhan saya.</p>
+    <p>Proyek ini saya pakai untuk belajar bagaimana asisten suara desktop dibangun: antarmuka Qt, state animasi, tool calling, memori, dan integrasi model AI.</p>
+  </section>
+
+  <section class="card">
+    <h2>Teknologi</h2>
+    <div class="tags" aria-label="Teknologi LEYA">
+      <span class="tag">Python</span>
+      <span class="tag">PyQt6</span>
+      <span class="tag">Gemini Live</span>
+      <span class="tag">Voice AI</span>
+      <span class="tag">Tool Calling</span>
+      <span class="tag">Long-term Memory</span>
+      <span class="tag">Desktop HUD</span>
+    </div>
+    <p>Antarmukanya dibangun sebagai aplikasi desktop, bukan halaman web. Halaman ini hanya showcase portofolio; kode dan panduan menjalankannya ada di repo GitHub LEYA.</p>
+    <a class="btn ghost" href="https://github.com/muchammadleonardtaufikputra-bot/LEYA" target="_blank" rel="noopener noreferrer">Buka GitHub LEYA ↗</a>
+  </section>
+</div>
+
+<aside class="notice" aria-label="Kredit dan lisensi">
+  <b>Kredit &amp; lisensi:</b> Dikembangkan dari Mark-LVIII oleh FatihMakes, lisensi CC BY-NC 4.0, dimodifikasi. LEYA bukan dibuat dari nol; identitas, tema Singa Gelap, dan penyesuaian pengalamannya adalah pengembangan saya dari fondasi open-source tersebut. Repo hasil modifikasi: <a href="https://github.com/muchammadleonardtaufikputra-bot/LEYA" target="_blank" rel="noopener noreferrer">github.com/muchammadleonardtaufikputra-bot/LEYA</a>.
+</aside>
+
+<footer class="foot">LEYA · Leon&rsquo;s Electronic Youth Assistant · Voice AI desktop dengan HUD Singa Gelap · Dikembangkan dari Mark-LVIII oleh FatihMakes (CC BY-NC 4.0), dimodifikasi</footer>
+</main>
+<script>
+(function () {
+  var visual = document.getElementById('leyaVisual');
+  var chip = document.getElementById('stateChip');
+  var log = document.getElementById('stateLog');
+  var buttons = Array.prototype.slice.call(document.querySelectorAll('.state-controls button'));
+  var states = {
+    idle: { chip: 'IDLE', log: 'LEYA siap. HUD singa bernapas pelan sambil menunggu perintah.' },
+    listening: { chip: 'LISTENING', log: 'LEYA mendengarkan perintah suara...' },
+    speaking: { chip: 'SPEAKING', log: 'LEYA menjawab; glow HUD mengikuti suaranya.' },
+    muted: { chip: 'MUTED', log: 'Mikrofon dimatikan. HUD meredup sampai LEYA diaktifkan lagi.' }
+  };
+
+  function setState(name) {
+    if (!states[name]) return;
+    visual.setAttribute('data-state', name);
+    chip.textContent = states[name].chip;
+    log.textContent = states[name].log;
+    buttons.forEach(function (button) {
+      button.setAttribute('aria-pressed', button.getAttribute('data-state') === name ? 'true' : 'false');
+    });
+  }
+
+  buttons.forEach(function (button) {
+    button.addEventListener('click', function () {
+      setState(button.getAttribute('data-state'));
+    });
+  });
+})();
+</script>
+</body>
+</html>

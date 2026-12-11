@@ -139,6 +139,38 @@
       ],
       "title": "NEMESIS — Adversary Research & Emulation System",
       "url": "https://muchammadleonardtaufikputra-bot.github.io/portofolio/projects/nemesis/"
+    },
+    {
+      "category": "CYBERSECURITY / BLUE TEAM",
+      "description": "Pemindai header keamanan web berbahasa Python (stdlib saja, tanpa install apa-apa) — cek 10 header (HTTPS, HSTS, CSP, X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-Policy, Cross-Origin, kebocoran Server/X-Powered-By) plus flag cookie, lalu kasih skor 0–100 + nilai A–F + saran perbaikan. Jalan di laptop dan Termux.",
+      "description_en": "A Python web security header scanner (stdlib only, nothing to install) — checks 10 headers (HTTPS, HSTS, CSP, X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-Policy, Cross-Origin, Server/X-Powered-By disclosure) plus cookie flags, then gives a 0–100 score, an A–F grade, and fix suggestions. Runs on laptop and Termux.",
+      "icon": "🔍",
+      "tags": [
+        "Python",
+        "Cybersecurity",
+        "Blue Team",
+        "Web Security",
+        "Termux"
+      ],
+      "title": "HEIMDALL — Web Security Header Scanner",
+      "url": "https://muchammadleonardtaufikputra-bot.github.io/portofolio/projects/heimdall/"
+    },
+    {
+      "category": "AI / PROGRAMMING",
+      "description": "Asisten AI suara pribadi dengan HUD singa emas “Singa Gelap” yang beranimasi mengikuti suara, percakapan real-time, mode bubble melayang, tools untuk membantu aktivitas di laptop, dan memori jangka panjang. Dikembangkan dari Mark-LVIII oleh FatihMakes (CC BY-NC 4.0) dan dimodifikasi menjadi LEYA.",
+      "description_en": "A personal voice AI assistant with an animated golden-lion “Singa Gelap” HUD that reacts to speech, real-time conversation, a floating bubble mode, laptop-assistant tools, and long-term memory. Developed from Mark-LVIII by FatihMakes (CC BY-NC 4.0) and modified into LEYA.",
+      "icon": "🦁",
+      "tags": [
+        "Python",
+        "PyQt6",
+        "Gemini Live",
+        "Voice AI",
+        "AI Assistant",
+        "HUD"
+      ],
+      "title": "LEYA — Leon's Electronic Youth Assistant",
+      "url": "https://muchammadleonardtaufikputra-bot.github.io/portofolio/projects/leya/",
+      "githubUrl": "https://github.com/muchammadleonardtaufikputra-bot/LEYA"
     }
   ],
   "certificates": [
@@ -157,6 +189,16 @@
       "icon": "📋",
       "description": "Membahas tuntas dasar manajemen proyek sebagai pondasi menjadi manajer proyek — pengenalan manajemen proyek, siklus dan metodologi (Waterfall vs Agile, Lean, Six Sigma), struktur dan budaya organisasi, hingga karier manajer proyek.",
       "description_en": "Covering the fundamentals of project management — project lifecycle and methodologies (Waterfall vs Agile, Lean, Six Sigma), organisational structure and culture, and the project manager career path."
+    },
+    {
+      "title": "AI Unlocked: Your First Step into Artificial Intelligence",
+      "issuer": "Dicoding — Pijak 2027",
+      "date": "1 Desember 2026",
+      "date_en": "December 1, 2026",
+      "file": "certificates/ai-unlocked-your-first-step-into-artificial-intelligence-guest-speaker-session-1-pijak-2027-certificate.pdf",
+      "icon": "🤖",
+      "description": "Sertifikat kehadiran Guest Speaker Session #1 Pijak 2027 bersama Wisu Suntoyo, CTO IBM Indonesia — pengantar pertama ke dunia kecerdasan buatan.",
+      "description_en": "Attendance certificate for Guest Speaker Session #1 of Pijak 2027 with Wisu Suntoyo, CTO of IBM Indonesia — a first step into artificial intelligence."
     },
     {
       "title": "Memulai Pemrograman Dengan Java",
