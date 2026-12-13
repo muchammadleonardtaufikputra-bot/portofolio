@@ -62,7 +62,9 @@
         "JavaScript"
       ],
       "title": "Personal Portfolio",
-      "url": ""
+      "url": "",
+      "writeup": "Portofolio saya ini isinya 8 proyek dan 8 sertifikat, saya bikin pakai HTML, CSS, dan JavaScript. Datanya saya simpan di satu file JSON, jadi kalau ada proyek atau sertifikat baru, saya tinggal ubah datanya, nggak perlu utak-atik kode. Websitenya dua bahasa, Indonesia dan Inggris, dan tiap proyek punya halaman showcase sendiri. Saya juga sempat benerin biar tetap ringan dibuka di HP, karena kebanyakan orang bukanya dari HP. Portofolio ini nggak pernah benar-benar selesai, tiap saya dapat proyek atau sertifikat baru langsung saya masukin ke sini.",
+      "writeup_en": "My portfolio holds 8 projects and 8 certificates. I built it with HTML, CSS, and JavaScript, and the data lives in one JSON file, so when I get a new project or certificate I just edit the data instead of touching the code. The site is bilingual, Indonesian and English, and each project has its own showcase page. I also optimised it for phones, since that's where most people open it. This portfolio is never really finished. Every new project or certificate I earn goes straight into it."
     },
     {
       "category": "PROGRAMMING",
@@ -117,7 +119,9 @@
         "Incident Response"
       ],
       "title": "SENTINEL X — Threat Detection & Incident Response",
-      "url": "https://muchammadleonardtaufikputra-bot.github.io/portofolio/projects/sentinel-x/"
+      "url": "https://muchammadleonardtaufikputra-bot.github.io/portofolio/projects/sentinel-x/",
+      "writeup": "SENTINEL-X ini awalnya dari rasa penasaran saya: sebenarnya apa saja yang terjadi di komputer Windows saya di belakang layar? Saya bikin alat pakai Python yang ngumpulin kejadian-kejadian keamanan dari sistem, terus nampilinnya di dashboard lokal biar gampang dibaca. Jadi kalau ada yang aneh, kelihatan di satu layar, nggak perlu ngubek-ngubek log satu-satu. Dari proyek ini saya jadi paham cara kerja alat SOC itu gimana, walaupun versi saya masih sederhana banget.",
+      "writeup_en": "SENTINEL-X started from a simple question: what is actually happening on my Windows machine in the background? I built a Python tool that collects security events from the system and shows them on a local dashboard, so anything unusual is visible on one screen instead of buried in logs. It's a simple version of what SOC tools do, and building it taught me how they work."
     },
     {
       "category": "CYBERSECURITY / BLUE TEAM",
@@ -138,7 +142,9 @@
         "JavaScript"
       ],
       "title": "NEMESIS — Adversary Research & Emulation System",
-      "url": "https://muchammadleonardtaufikputra-bot.github.io/portofolio/projects/nemesis/"
+      "url": "https://muchammadleonardtaufikputra-bot.github.io/portofolio/projects/nemesis/",
+      "writeup": "Kalau SENTINEL-X itu buat mantau, NEMESIS ini buat sisi bertahannya. Saya bikin pakai Python dan Flask, isinya platform keamanan defensif alias blue team. Saya juga bikinin halaman showcase-nya di portofolio, biar orang bisa lihat cara kerjanya tanpa harus jalanin kodenya dulu. Yang saya pelajari dari proyek ini: keamanan itu nggak cukup paham cara nyerang, harus paham juga cara bertahan, dan dua-duanya saling nyambung.",
+      "writeup_en": "If SENTINEL-X is for monitoring, NEMESIS is for the defence side. I built it with Python and Flask as a blue team security platform, and made a showcase page for it on my portfolio so people can see how it works without running the code first. What I learned: knowing how attacks work is not enough, you also need to understand defence, and the two are connected."
     },
     {
       "category": "CYBERSECURITY / BLUE TEAM",
@@ -153,7 +159,9 @@
         "Termux"
       ],
       "title": "HEIMDALL — Web Security Header Scanner",
-      "url": "https://muchammadleonardtaufikputra-bot.github.io/portofolio/projects/heimdall/"
+      "url": "https://muchammadleonardtaufikputra-bot.github.io/portofolio/projects/heimdall/",
+      "writeup": "HEIMDALL ini scanner header keamanan website, saya bikin pakai Python murni tanpa library tambahan. Dia ngecek 10 hal sekaligus, dari HTTPS, HSTS, CSP, sampai flag cookie, terus ngasih skor 0–100 plus grade A–F. Pas pertama saya tes ke website portofolio dan website kelas saya sendiri, skornya cuma 30/100, grade F. Kaget juga awalnya. Ternyata GitHub Pages memang nggak ngizinin pasang header custom, jadi bukan salah kode saya. Dari situ saya belajar solusinya pakai Cloudflare atau Netlify. Saya juga sempat jalanin HEIMDALL di Termux HP saya, hasilnya sama persis.",
+      "writeup_en": "HEIMDALL is a website security header scanner I wrote in pure Python, no extra libraries. It checks 10 things at once, from HTTPS, HSTS, and CSP to cookie flags, then gives a score out of 100 with an A–F grade. The first time I ran it on my own portfolio and class websites, both scored 30/100, an F. That surprised me. It turned out GitHub Pages simply doesn't allow custom headers, so it wasn't my code's fault. That's how I learned the fix is Cloudflare or Netlify. I also ran HEIMDALL in Termux on my phone and got exactly the same result."
     },
     {
       "category": "AI / PROGRAMMING",
@@ -170,7 +178,9 @@
       ],
       "title": "LEYA — Leon's Electronic Youth Assistant",
       "url": "https://muchammadleonardtaufikputra-bot.github.io/portofolio/projects/leya/",
-      "githubUrl": "https://github.com/muchammadleonardtaufikputra-bot/LEYA"
+      "githubUrl": "https://github.com/muchammadleonardtaufikputra-bot/LEYA",
+      "writeup": "LEYA ini asisten AI desktop yang lagi saya bangun. Awalnya saya belajar dari proyek open-source Mark-LVIII buatan FatihMakes, saya ganti namanya jadi LEYA dan saya ubah tampilannya pakai tema singa emas gelap. Kredit dan lisensinya tetap saya pertahankan. Tapi lama-lama saya ngerasa kurang puas, karena itu bukan fondasi saya sendiri. Akhirnya saya bikin versi saya dari nol, kode original, modul-modulnya saya susun sendiri. Versi saya bisa jalan dua mode: offline pakai model lokal Ollama di laptop (nggak butuh internet, nggak butuh API key) dan online pakai Gemini. Pindah mode pun riwayat chatnya tetap nyambung. Proyek ini yang paling ngajarin saya soal arsitektur asisten AI dan function calling.",
+      "writeup_en": "LEYA is a desktop AI assistant I'm building. I started by learning from Mark-LVIII, an open-source project by FatihMakes. I renamed it LEYA, redesigned it with a dark golden lion theme, and kept the original credit and licence. But after a while it didn't feel like mine, so I built my own version from scratch, original code, my own modules. My version runs in two modes: offline with a local Ollama model on my laptop (no internet, no API key), and online with Gemini. The chat history carries over when I switch modes. This project taught me the most about AI assistant architecture and function calling."
     }
   ],
   "certificates": [

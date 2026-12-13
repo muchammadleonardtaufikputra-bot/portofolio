@@ -28,6 +28,14 @@ python heimdall.py   # kalau URL kosong, ditanya dulu</pre><p class="muted" styl
 </div>
 <footer class="foot">HEIMDALL · Educational header scanner · Built with Python (stdlib only) · Repo: github.com/muchammadleonardtaufikputra-bot/HEIMDALL</footer>
 </main>
+
+<section style="max-width:1100px;margin:14px auto;padding:0 22px">
+<div style="background:linear-gradient(145deg,#14263a,#101e2e);border:1px solid #29445f;border-radius:13px;padding:20px;color:#e9f3fc;font:14px/1.7 Inter,system-ui,Arial,sans-serif">
+<h2 style="font-size:16px;margin:0 0 10px">Cerita di balik proyek ini</h2>
+<p style="margin:0 0 12px">HEIMDALL ini scanner header keamanan website, saya bikin pakai Python murni tanpa library tambahan. Dia ngecek 10 hal sekaligus, dari HTTPS, HSTS, CSP, sampai flag cookie, terus ngasih skor 0–100 plus grade A–F. Pas pertama saya tes ke website portofolio dan website kelas saya sendiri, skornya cuma 30/100, grade F. Kaget juga awalnya. Ternyata GitHub Pages memang nggak ngizinin pasang header custom, jadi bukan salah kode saya. Dari situ saya belajar solusinya pakai Cloudflare atau Netlify. Saya juga sempat jalanin HEIMDALL di Termux HP saya, hasilnya sama persis.</p>
+<p style="margin:0;color:#9db2c8" lang="en">HEIMDALL is a website security header scanner I wrote in pure Python, no extra libraries. It checks 10 things at once, from HTTPS, HSTS, and CSP to cookie flags, then gives a score out of 100 with an A–F grade. The first time I ran it on my own portfolio and class websites, both scored 30/100, an F. That surprised me. It turned out GitHub Pages simply doesn&#x27;t allow custom headers, so it wasn&#x27;t my code&#x27;s fault. That&#x27;s how I learned the fix is Cloudflare or Netlify. I also ran HEIMDALL in Termux on my phone and got exactly the same result.</p>
+</div>
+</section>
 <script>
 const CHECKS=[
 {name:"HTTPS",pts:10,on:true,why:"Koneksi terenkripsi. Tanpa HTTPS, data bisa disadap di tengah jalan."},
