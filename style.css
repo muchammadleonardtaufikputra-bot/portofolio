@@ -813,3 +813,10 @@ img,svg,video,canvas{max-width:100%}
 .eyebrow{color:#e8c15a}
 @media(max-width:650px){.section-heading h2{letter-spacing:-2px}#certificates .cert-card{padding:16px 2px;gap:12px}}
 @media(prefers-reduced-motion:reduce){#certificates .cert-card{animation:none!important}}
+
+/* OVERFLOW ROOT FIX — diagnosis: .section.nav-reveal 3D transform
+   expands bounding rect 64px past viewport on phones. */
+@media(max-width:900px){
+  .section.nav-reveal{transform:none!important;perspective:none!important}
+  .visual-caption{right:2%!important;max-width:90vw}
+}
