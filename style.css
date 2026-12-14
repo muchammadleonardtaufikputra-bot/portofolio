@@ -748,3 +748,10 @@ html[data-theme="light"] .shadow-item:hover{border-color:rgba(124,58,237,.45);ba
 .wheel-detail-card h3{background:linear-gradient(100deg,#fff8e6,#e8c15a 35%,#d946ef 60%,#fff8e6);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:title-sweep 4.5s ease-in-out infinite alternate}
 .shadow-item:active{transform:scale(.99)}
 @media(prefers-reduced-motion:reduce){.shadow-item,.shadow-arrow,.works-detail .wheel-detail-card,.wheel-detail-card h3{animation:none!important}}
+
+/* OVERFLOW FIX — 2026-12-14, Leon: "kenapa ada space di kanan". */
+html,body{overflow-x:clip;max-width:100%}
+#projects{overflow:hidden}
+#projects .works-wheel-wrap{max-width:100%;box-sizing:border-box}
+.shadow-title{overflow-wrap:anywhere}
+.ghost-word{max-width:100%}
