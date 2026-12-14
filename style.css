@@ -717,3 +717,21 @@ html[data-theme="light"] .shadow-item:hover{border-color:rgba(124,58,237,.45);ba
 .works-wheel-col{transform:perspective(1400px) rotateX(4deg)}
 @media(max-width:650px){.wheel-item{transform:rotate(var(--a)) translateY(calc(var(--wheel-r) * -1)) rotate(calc(var(--a) * -1 - var(--wheel-rot,0deg))) translateZ(16px)}.wheel-item.is-active{transform:rotate(var(--a)) translateY(calc(var(--wheel-r) * -1)) rotate(calc(var(--a) * -1 - var(--wheel-rot,0deg))) translateZ(44px) scale(1.08)}}
 @media(prefers-reduced-motion:reduce){.works-wheel-col{transform:none}}
+
+/* GIANT PROJECT LIST — 2026-12-14, Leon: roda jelek, ganti daftar raksasa.
+   Wheel + HUD + controls hidden; detail column becomes monumental list.
+   Revert: delete this block. */
+.works-wheel-col,.wheel-controls{display:none!important}
+#projects .works-wheel-wrap{display:block;padding:10px 26px 26px}
+.works-detail{max-width:none;margin:0;padding:0}
+.shadow-list{display:block}
+.shadow-item{display:flex;align-items:center;gap:18px;width:100%;text-align:left;background:transparent;border:0;border-top:1px solid rgba(192,132,252,.18);border-radius:0;padding:20px 6px;opacity:1;filter:none;transform:none;cursor:pointer;transition:padding .25s,background .25s}
+.shadow-item:hover{padding-left:20px;background:linear-gradient(90deg,rgba(232,193,90,.14),transparent 70%)}
+.shadow-icon{font-size:26px;flex:0 0 auto}
+.shadow-title{font-size:clamp(30px,6vw,58px);font-weight:900;letter-spacing:-2px;line-height:1;text-transform:uppercase;color:transparent;-webkit-text-stroke:1.5px rgba(247,245,255,.75)}
+.shadow-item:hover .shadow-title{color:#f7f5ff;-webkit-text-stroke:0}
+.shadow-cat{display:block;font-size:10px;letter-spacing:3px;color:#e8c15a}
+.shadow-arrow{margin-left:auto;font-size:26px;color:#e8c15a}
+.works-detail .wheel-detail-card{margin:14px 0;border-radius:20px;background:linear-gradient(120deg,rgba(232,193,90,.16),rgba(217,70,239,.14));border:1px solid rgba(232,193,90,.45)}
+.wheel-detail-card h3{font-size:clamp(34px,7vw,64px);letter-spacing:-2px;line-height:1;text-transform:uppercase}
+@media(max-width:650px){#projects .works-wheel-wrap{padding:6px 14px 18px}.shadow-item{padding:16px 2px;gap:12px}.shadow-icon{font-size:20px}.shadow-cat{display:none}}
