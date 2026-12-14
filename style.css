@@ -786,3 +786,30 @@ img,svg,video,canvas{max-width:100%}
 .footer-giant{font-size:clamp(80px,18vw,240px);font-weight:900;letter-spacing:-6px;line-height:.78;text-align:center;color:transparent;-webkit-text-stroke:2px rgba(232,193,90,.35);transform:translateY(22%);overflow:hidden;white-space:nowrap}
 @media(max-width:650px){#skills .skill-card,#contact .social-link{padding:16px 2px;gap:12px}#skills .skill-icon{font-size:20px}}
 @media(prefers-reduced-motion:reduce){#skills .skill-card{animation:none!important}}
+
+/* WHOLE-SITE DESIGN ALIGNMENT — 2026-12-14, Leon: "Sesuaikan dengan keseluruhan".
+   One language everywhere: giant uppercase headings left-aligned,
+   gold-magenta gradients, outline ghost words, giant rows. */
+.section-heading{text-align:left;margin-left:0}
+.section-heading .eyebrow{justify-content:flex-start;color:#e8c15a}
+.section-heading h2{font-size:clamp(38px,7vw,72px);text-transform:uppercase;letter-spacing:-3px;line-height:.98}
+.section-heading h2 span{background:linear-gradient(100deg,#fff8e6,#e8c15a 40%,#d946ef);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ghost-word{color:transparent;-webkit-text-stroke:1.5px rgba(232,193,90,.16);text-transform:uppercase}
+.btn.primary{background:linear-gradient(110deg,#e8c15a,#d946ef);color:#171106;box-shadow:0 12px 32px rgba(217,70,239,.35)}
+.navbar .logo span{color:#e8c15a}
+#certificates .certificates-grid{display:block;max-width:1000px}
+#certificates .cert-card{display:flex;align-items:center;gap:18px;background:transparent;border:0;border-top:1px solid rgba(192,132,252,.18);border-radius:0;padding:20px 6px;animation:row-in .65s cubic-bezier(.2,.8,.25,1) both}
+#certificates .cert-card:hover{padding-left:20px;background:linear-gradient(90deg,rgba(232,193,90,.14),transparent 70%);transform:none}
+#certificates .cert-card h3{font-size:clamp(22px,4.5vw,40px);font-weight:900;letter-spacing:-1.5px;line-height:1.05;text-transform:uppercase;color:transparent;-webkit-text-stroke:1.2px rgba(247,245,255,.75)}
+#certificates .cert-card:hover h3{background:linear-gradient(100deg,#fff8e6,#e8c15a 40%,#d946ef);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:0}
+#certificates .cert-issuer{color:#e8c15a;letter-spacing:2px;text-transform:uppercase;font-size:10px}
+.services-list{max-width:1000px}
+.service-title{font-size:clamp(26px,5vw,46px);font-weight:900;letter-spacing:-2px;text-transform:uppercase}
+.service-index{color:#e8c15a}
+.about-card{border-radius:22px;border-color:rgba(232,193,90,.35);background:linear-gradient(130deg,rgba(232,193,90,.10),rgba(217,70,239,.08),rgba(17,16,29,.94))}
+.about-mark{color:transparent;-webkit-text-stroke:1.5px rgba(232,193,90,.7)}
+.terminal-window{border-color:rgba(232,193,90,.4);border-radius:20px}
+.hero h1 span{background:linear-gradient(100deg,#fff8e6,#e8c15a 40%,#d946ef);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{color:#e8c15a}
+@media(max-width:650px){.section-heading h2{letter-spacing:-2px}#certificates .cert-card{padding:16px 2px;gap:12px}}
+@media(prefers-reduced-motion:reduce){#certificates .cert-card{animation:none!important}}
