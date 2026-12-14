@@ -763,3 +763,26 @@ img,svg,video,canvas{max-width:100%}
 .section,.hero,.navbar,.footer{max-width:100vw;box-sizing:border-box}
 .marquee,.tech-marquee{overflow:hidden;max-width:100vw}
 .ambient{display:none}
+
+/* SKILLS + KONTAK MOCKUP MERGE — 2026-12-14, Leon: "Gabungin ngab".
+   Mockup mockup-skills-kontak-leon installed into live portfolio. */
+#skills .skills-grid{display:block;max-width:1000px}
+#skills .skill-card{display:flex;align-items:center;gap:18px;background:transparent;border:0;border-top:1px solid rgba(192,132,252,.18);border-radius:0;padding:20px 6px;animation:row-in .65s cubic-bezier(.2,.8,.25,1) both}
+#skills .skill-card:nth-child(2){animation-delay:.07s}#skills .skill-card:nth-child(3){animation-delay:.14s}#skills .skill-card:nth-child(4){animation-delay:.21s}#skills .skill-card:nth-child(5){animation-delay:.28s}#skills .skill-card:nth-child(6){animation-delay:.35s}
+#skills .skill-card:hover{padding-left:20px;background:linear-gradient(90deg,rgba(232,193,90,.14),transparent 70%);transform:none}
+#skills .skill-index{font-size:11px;letter-spacing:3px;color:#e8c15a}
+#skills .skill-icon{font-size:26px}
+#skills .skill-card h3{font-size:clamp(30px,6vw,56px);font-weight:900;letter-spacing:-2px;line-height:1;text-transform:uppercase;color:transparent;-webkit-text-stroke:1.5px rgba(247,245,255,.75)}
+#skills .skill-card:hover h3{background:linear-gradient(100deg,#fff8e6,#e8c15a 40%,#d946ef);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:0}
+#skills .skill-card p{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#e8c15a;margin-top:6px}
+#contact .contact-panel{border:0;background:transparent;text-align:left;padding:30px 0}
+#contact .contact-panel h2{font-size:clamp(44px,9vw,92px);text-transform:uppercase;letter-spacing:-3px}
+#contact .social-links{display:block}
+#contact .social-link{display:flex;align-items:center;gap:18px;background:transparent;border:0;border-top:1px solid rgba(192,132,252,.18);border-radius:0;padding:22px 6px;min-height:0;backdrop-filter:none}
+#contact .social-link:hover{padding-left:20px;background:linear-gradient(90deg,rgba(232,193,90,.14),transparent 70%);transform:none}
+#contact .social-copy>b{font-size:clamp(28px,5.5vw,50px);font-weight:900;letter-spacing:-2px;line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(247,245,255,.75)}
+#contact .social-link:hover .social-copy>b{background:linear-gradient(100deg,#fff8e6,#e8c15a 40%,#d946ef);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:0}
+#contact .social-copy>strong{color:#e8c15a;font-size:13px;letter-spacing:1px}
+.footer-giant{font-size:clamp(80px,18vw,240px);font-weight:900;letter-spacing:-6px;line-height:.78;text-align:center;color:transparent;-webkit-text-stroke:2px rgba(232,193,90,.35);transform:translateY(22%);overflow:hidden;white-space:nowrap}
+@media(max-width:650px){#skills .skill-card,#contact .social-link{padding:16px 2px;gap:12px}#skills .skill-icon{font-size:20px}}
+@media(prefers-reduced-motion:reduce){#skills .skill-card{animation:none!important}}
