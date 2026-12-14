@@ -705,3 +705,15 @@ html[data-theme="light"] .shadow-item:hover{border-color:rgba(124,58,237,.45);ba
 .works-wheel::before,.works-wheel::after,.wheel-ticks,.wheel-sweep,.wheel-arc,.wheel-ring::before,.hud-link{display:none!important}
 .hud-readout{display:none!important}
 .wheel-progress{display:none!important}
+
+/* WHEEL 3D — 2026-12-14, Leon: "Buat 3d".
+   Roda dimiringkan dalam ruang 3D, satelit melayang di kedalaman
+   berbeda, satelit aktif paling depan dengan bayangan jatuh. */
+.works-wheel{perspective:1100px}
+.wheel-ring{transform-style:preserve-3d}
+.wheel-item{transform:rotate(var(--a)) translateY(calc(var(--wheel-r) * -1)) rotate(calc(var(--a) * -1 - var(--wheel-rot,0deg))) translateZ(26px);box-shadow:0 18px 34px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.14)}
+.wheel-item.is-active{transform:rotate(var(--a)) translateY(calc(var(--wheel-r) * -1)) rotate(calc(var(--a) * -1 - var(--wheel-rot,0deg))) translateZ(72px) scale(1.12);box-shadow:0 30px 54px rgba(0,0,0,.62),0 0 34px rgba(232,193,90,.45)}
+.wheel-center{transform:translateZ(44px);box-shadow:0 26px 60px rgba(0,0,0,.55),0 0 70px rgba(232,193,90,.45),inset 0 0 34px rgba(232,193,90,.25)}
+.works-wheel-col{transform:perspective(1400px) rotateX(4deg)}
+@media(max-width:650px){.wheel-item{transform:rotate(var(--a)) translateY(calc(var(--wheel-r) * -1)) rotate(calc(var(--a) * -1 - var(--wheel-rot,0deg))) translateZ(16px)}.wheel-item.is-active{transform:rotate(var(--a)) translateY(calc(var(--wheel-r) * -1)) rotate(calc(var(--a) * -1 - var(--wheel-rot,0deg))) translateZ(44px) scale(1.08)}}
+@media(prefers-reduced-motion:reduce){.works-wheel-col{transform:none}}
