@@ -700,3 +700,8 @@ html[data-theme="light"] .shadow-item:hover{border-color:rgba(124,58,237,.45);ba
 .wheel-item.is-active::after{background:#fff;box-shadow:0 0 18px #e8c15a,0 0 30px #d946ef}
 .wheel-sweep{background:conic-gradient(from -14deg at 50% 50%,transparent 0deg,rgba(232,193,90,.20) 14deg,transparent 28deg)}
 @media(max-width:650px){.works-wheel::before{inset:8% 0}}
+
+/* NO LINES — 2026-12-14, Leon: "Hapus garis2nya". */
+.works-wheel::before,.works-wheel::after,.wheel-ticks,.wheel-sweep,.wheel-arc,.wheel-ring::before,.hud-link{display:none!important}
+.hud-readout{display:none!important}
+.wheel-progress{display:none!important}
