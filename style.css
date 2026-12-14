@@ -679,3 +679,24 @@ html[data-theme="light"] .shadow-item:hover{border-color:rgba(124,58,237,.45);ba
   .works-detail{padding:8px}
   .shadow-item{border-radius:14px}
 }
+
+/* WHEEL LINES CLEANUP — 2026-12-14, Leon: "Garis2 rodanya malah bikin aneh".
+   Remove tick ring, dashed ring and outer ring; keep only soft glow. */
+.wheel-ticks{display:none!important}
+.wheel-ring::before{display:none!important}
+.works-wheel::after{display:none!important}
+.wheel-sweep{opacity:.45}
+.wheel-arc{opacity:.55}
+.hud-readout{border-color:transparent;background:transparent}
+
+/* HUB SATELIT ORBIT — 2026-12-14, pilihan Leon dari referensi roda.
+   Inti bercahaya di tengah, proyek = satelit kaca mengorbit, tanpa
+   garis tick/ring. Satu orbit elips sangat tipis + beam ke satelit aktif. */
+.works-wheel{background:radial-gradient(circle at 50% 50%,rgba(232,193,90,.16),rgba(217,70,239,.10) 34%,transparent 62%)}
+.works-wheel::before{content:"";position:absolute;inset:6% 2%;border:1px solid rgba(232,193,90,.14);border-radius:50%;transform:rotate(-8deg) scaleY(.92);pointer-events:none}
+.wheel-center{box-shadow:0 0 70px rgba(232,193,90,.45),0 0 120px rgba(217,70,239,.35),inset 0 0 34px rgba(232,193,90,.25)}
+.wheel-item{border-radius:18px}
+.wheel-item::after{content:"";position:absolute;left:50%;top:-7px;width:7px;height:7px;margin-left:-3.5px;border-radius:50%;background:#e8c15a;box-shadow:0 0 12px #e8c15a}
+.wheel-item.is-active::after{background:#fff;box-shadow:0 0 18px #e8c15a,0 0 30px #d946ef}
+.wheel-sweep{background:conic-gradient(from -14deg at 50% 50%,transparent 0deg,rgba(232,193,90,.20) 14deg,transparent 28deg)}
+@media(max-width:650px){.works-wheel::before{inset:8% 0}}
