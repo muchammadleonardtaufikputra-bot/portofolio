@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
+Disallow: /admin/
+Disallow: /love/
+Disallow: /birthday/
+Disallow: /links/
 
 Sitemap: https://muchammadleonardtaufikputra-bot.github.io/portofolio/sitemap.xml
