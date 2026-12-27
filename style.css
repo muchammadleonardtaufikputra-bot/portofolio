@@ -834,3 +834,16 @@ img,svg,video,canvas{max-width:100%}
 .cursor-glow{background:radial-gradient(circle,rgba(232,193,90,.16) 0%,rgba(217,70,239,.10) 38%,transparent 72%)}
 @media(max-width:650px){.giant-stats{grid-template-columns:repeat(2,1fr);padding:40px 6% 6px}}
 @media(prefers-reduced-motion:reduce){.gstat{animation:none!important}}
+
+/* TITLE VISIBILITY FIX — 2026-12-27, Leon: judul hilang, baru muncul setelah ditekan.
+   Outline titles used a near-white stroke and only filled on hover, so on
+   touch screens / light theme they were invisible until tapped. */
+html[data-theme="light"] .shadow-title,
+html[data-theme="light"] #skills .skill-card h3,
+html[data-theme="light"] #certificates .cert-card h3,
+html[data-theme="light"] #contact .social-copy>b{-webkit-text-stroke-color:rgba(23,17,6,.8)}
+@media(hover:none){
+  .shadow-title{color:#f7f5ff;-webkit-text-stroke:0}
+  #skills .skill-card h3,#certificates .cert-card h3,#contact .social-copy>b{background:linear-gradient(100deg,#b45309,#d946ef);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:0}
+  html[data-theme="light"] .shadow-title{color:#171106}
+}
