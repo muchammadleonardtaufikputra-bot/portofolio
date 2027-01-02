@@ -63,8 +63,8 @@
       ],
       "title": "Personal Portfolio",
       "url": "",
-      "writeup": "Portofolio saya ini isinya 8 proyek dan 10 sertifikat, saya bikin pakai HTML, CSS, dan JavaScript. Datanya saya simpan di satu file JSON, jadi kalau ada proyek atau sertifikat baru, saya tinggal ubah datanya, nggak perlu utak-atik kode. Websitenya dua bahasa, Indonesia dan Inggris, dan tiap proyek punya halaman showcase sendiri. Saya juga sempat benerin biar tetap ringan dibuka di HP, karena kebanyakan orang bukanya dari HP. Portofolio ini nggak pernah benar-benar selesai, tiap saya dapat proyek atau sertifikat baru langsung saya masukin ke sini.",
-      "writeup_en": "My portfolio holds 8 projects and 10 certificates. I built it with HTML, CSS, and JavaScript, and the data lives in one JSON file, so when I get a new project or certificate I just edit the data instead of touching the code. The site is bilingual, Indonesian and English, and each project has its own showcase page. I also optimised it for phones, since that's where most people open it. This portfolio is never really finished. Every new project or certificate I earn goes straight into it."
+      "writeup": "Portofolio saya ini isinya 8 proyek dan 11 sertifikat, saya bikin pakai HTML, CSS, dan JavaScript. Datanya saya simpan di satu file JSON, jadi kalau ada proyek atau sertifikat baru, saya tinggal ubah datanya, nggak perlu utak-atik kode. Websitenya dua bahasa, Indonesia dan Inggris, dan tiap proyek punya halaman showcase sendiri. Saya juga sempat benerin biar tetap ringan dibuka di HP, karena kebanyakan orang bukanya dari HP. Portofolio ini nggak pernah benar-benar selesai, tiap saya dapat proyek atau sertifikat baru langsung saya masukin ke sini.",
+      "writeup_en": "My portfolio holds 8 projects and 11 certificates. I built it with HTML, CSS, and JavaScript, and the data lives in one JSON file, so when I get a new project or certificate I just edit the data instead of touching the code. The site is bilingual, Indonesian and English, and each project has its own showcase page. I also optimised it for phones, since that's where most people open it. This portfolio is never really finished. Every new project or certificate I earn goes straight into it."
     },
     {
       "category": "PROGRAMMING",
@@ -184,6 +184,19 @@
     }
   ],
   "certificates": [
+    {
+      "title": "Foundations of Cybersecurity",
+      "issuer": "Google — Coursera",
+      "date": "2 Januari 2027",
+      "date_en": "January 2, 2027",
+      "verifyUrl": "https://coursera.org/share/d3d697e41b4bd03db80fd6b7dfa6e5e4",
+      "file": "https://coursera.org/share/d3d697e41b4bd03db80fd6b7dfa6e5e4",
+      "hours": "±10 jam",
+      "hours_en": "~10 hours",
+      "icon": "🎓",
+      "description": "Kursus pertama Google Cybersecurity Professional Certificate yang saya selesaikan di Coursera — dasar keamanan siber, cara serangan berdampak ke bisnis, etika keamanan, dan alat-alat yang dipakai analis keamanan siber.",
+      "description_en": "The first course of the Google Cybersecurity Professional Certificate, which I completed on Coursera — cybersecurity fundamentals, how attacks impact business operations, security ethics, and the tools cybersecurity analysts use."
+    },
     {
       "title": "Advent of Cyber 2026 — Certificate of Completion",
       "issuer": "TryHackMe",
