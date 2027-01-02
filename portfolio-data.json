@@ -63,8 +63,8 @@
       ],
       "title": "Personal Portfolio",
       "url": "",
-      "writeup": "Portofolio saya ini isinya 8 proyek dan 9 sertifikat, saya bikin pakai HTML, CSS, dan JavaScript. Datanya saya simpan di satu file JSON, jadi kalau ada proyek atau sertifikat baru, saya tinggal ubah datanya, nggak perlu utak-atik kode. Websitenya dua bahasa, Indonesia dan Inggris, dan tiap proyek punya halaman showcase sendiri. Saya juga sempat benerin biar tetap ringan dibuka di HP, karena kebanyakan orang bukanya dari HP. Portofolio ini nggak pernah benar-benar selesai, tiap saya dapat proyek atau sertifikat baru langsung saya masukin ke sini.",
-      "writeup_en": "My portfolio holds 8 projects and 9 certificates. I built it with HTML, CSS, and JavaScript, and the data lives in one JSON file, so when I get a new project or certificate I just edit the data instead of touching the code. The site is bilingual, Indonesian and English, and each project has its own showcase page. I also optimised it for phones, since that's where most people open it. This portfolio is never really finished. Every new project or certificate I earn goes straight into it."
+      "writeup": "Portofolio saya ini isinya 8 proyek dan 10 sertifikat, saya bikin pakai HTML, CSS, dan JavaScript. Datanya saya simpan di satu file JSON, jadi kalau ada proyek atau sertifikat baru, saya tinggal ubah datanya, nggak perlu utak-atik kode. Websitenya dua bahasa, Indonesia dan Inggris, dan tiap proyek punya halaman showcase sendiri. Saya juga sempat benerin biar tetap ringan dibuka di HP, karena kebanyakan orang bukanya dari HP. Portofolio ini nggak pernah benar-benar selesai, tiap saya dapat proyek atau sertifikat baru langsung saya masukin ke sini.",
+      "writeup_en": "My portfolio holds 8 projects and 10 certificates. I built it with HTML, CSS, and JavaScript, and the data lives in one JSON file, so when I get a new project or certificate I just edit the data instead of touching the code. The site is bilingual, Indonesian and English, and each project has its own showcase page. I also optimised it for phones, since that's where most people open it. This portfolio is never really finished. Every new project or certificate I earn goes straight into it."
     },
     {
       "category": "PROGRAMMING",
@@ -184,6 +184,18 @@
     }
   ],
   "certificates": [
+    {
+      "title": "Advent of Cyber 2026 — Certificate of Completion",
+      "issuer": "TryHackMe",
+      "date": "2 Januari 2027",
+      "date_en": "January 2, 2027",
+      "credential": "THM-JCP1GYCX1W",
+      "verifyUrl": "https://tryhackme.com/p/muchammadleonardtaufikputra",
+      "file": "https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-JCP1GYCX1W.pdf",
+      "icon": "🛡️",
+      "description": "Saya menyelesaikan seluruh 24 room Advent of Cyber 2026 di TryHackMe dan memperoleh Certificate of Completion pada 2 Januari 2027.",
+      "description_en": "I completed all 24 rooms of Advent of Cyber 2026 on TryHackMe and earned the Certificate of Completion on January 2, 2027."
+    },
     {
       "title": "Belajar Dasar Manajemen Proyek",
       "issuer": "Dicoding",
